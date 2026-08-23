@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HUANG · 设计 · 代码 · AI</title>
+  <meta name="description" content="Huang 的个人主页 — 用设计、代码与 AI 把想法变成作品。" />
+  <meta name="theme-color" content="#0a110d" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230a110d'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23d8b46a' font-family='Georgia,serif'%3EH%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true">
+    <div class="bg__orb bg__orb--a"></div>
+    <div class="bg__orb bg__orb--b"></div>
+    <div class="bg__orb bg__orb--c"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__noise"></div>
+  </div>
+
+  <header class="nav">
+    <nav class="nav__inner">
+      <a class="nav__logo" href="#top">HUANG<span class="nav__dot">.</span></a>
+      <div class="nav__links">
+        <a href="#works">作品</a>
+        <a href="#books">书单</a>
+        <a href="#films">影单</a>
+        <a href="#about">关于</a>
+      </div>
+      <a class="btn btn--sm" href="#contact">聊聊合作 <span class="btn__arrow">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg" style="background-image:url('images/hero.jpg')"></div>
+      <div class="hero__scrim"></div>
+      <div class="hero__container">
+        <div class="hero__content">
+          <p class="eyebrow reveal">DESIGN · CODE · AI</p>
+          <h1 class="hero__title">
+            <span class="hero__line reveal">让想法</span>
+            <span class="hero__line hero__line--accent reveal">长出<span class="serif-italic">枝叶</span></span>
+          </h1>
+          <p class="hero__sub reveal">
+            我是 <strong>Huang</strong>,19 岁,在沈阳建筑大学学习。
+            <br class="br-desktop" />
+            用生成式 AI、设计与自动化,设计中国风数智纹样 <em class="serif-italic">《潮生灯影》</em>,
+            也把读书、电影与自我成长过成长期的事。
+          </p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary" href="#works">查看作品 <span class="btn__arrow">↗</span></a>
+            <a class="btn btn--ghost" href="#about">了解我</a>
+          </div>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat reveal"><span class="hero__stat-num">08</span><span class="hero__stat-label">已读的书</span></div>
+          <div class="hero__stat reveal"><span class="hero__stat-num">05<sup>+</sup></span><span class="hero__stat-label">看过的电影</span></div>
+          <div class="hero__stat reveal"><span class="hero__stat-num">11</span><span class="hero__stat-label">人生原则</span></div>
+        </div>
+      </div>
+
+      <div class="hero__card-glass reveal">
+        <div class="hero__card-imgwrap"><img class="hero__card-img" src="images/work-desk.jpg" alt="桌面上的小绿植" loading="eager" /></div>
+        <div class="hero__card-body">
+          <span class="hero__card-badge">AVAILABLE · 2026</span>
+          <p class="hero__card-grade">Making the ordinary <span class="serif-italic">extraordinary</span></p>
+          <a class="card-link" href="#works">看看我在做什么 <span>→</span></a>
+        </div>
+        <div class="hero__card-tags"><span>AI 生图</span><span>纹样设计</span><span>自动化</span></div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>潮生灯影</span><i>✦</i><span>AI 生图</span><i>✦</i><span>纹样设计</span><i>✦</i><span>每日记录</span><i>✦</i>
+        <span>周月复盘</span><i>✦</i><span>读书</span><i>✦</i><span>电影</span><i>✦</i><span>自我成长</span><i>✦</i>
+        <span>潮生灯影</span><i>✦</i><span>AI 生图</span><i>✦</i><span>纹样设计</span><i>✦</i><span>每日记录</span><i>✦</i>
+        <span>周月复盘</span><i>✦</i><span>读书</span><i>✦</i><span>电影</span><i>✦</i><span>自我成长</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- 展示 / 系统 -->
+    <section class="section" id="showcase">
+      <div class="container showcase">
+        <div class="showcase__visual reveal">
+          <img class="showcase__img" src="images/workspace.jpg" alt="温暖的工作与绿植空间" loading="lazy" />
+          <div class="showcase__badge glass"><span class="showcase__badge-num">7</span><span>每天记录<br />让成长有迹可循</span></div>
+        </div>
+        <div class="showcase__text">
+          <p class="eyebrow reveal">GROWTH SYSTEM</p>
+          <h2 class="section__title reveal">把兴趣,<br />做成长期的事。</h2>
+          <p class="showcase__desc reveal">
+            用一套自我成长系统管理生活:每日记录 → 周/月/年复盘 → 书影输入 → 原则校准,
+            让 AI 成为长期的学习与工作伙伴。
+          </p>
+          <div class="showcase__stats">
+            <div class="stat-bar reveal"><span class="stat-bar__num">8<sup>本</sup></span><span class="stat-bar__label">已读 · 每月精进</span></div>
+            <div class="stat-bar reveal"><span class="stat-bar__num">11<sup>条</sup></span><span class="stat-bar__label">人生原则</span></div>
+            <div class="stat-bar reveal"><span class="stat-bar__num">∞</span><span class="stat-bar__label">持续热爱</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品 · 潮生灯影 -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__index">01</span>
+          <h2 class="section__title">作品 · 潮生灯影</h2>
+          <span class="section__note">海宁杯 · 中国风数智纹样文创</span>
+        </div>
+        <p class="works__concept reveal">
+          以钱塘江大潮的潮涌形态为纹样主基因,融入硖石灯彩「针孔透光」的光点语言,
+          生成兼具「潮的动势」与「灯的光感」的中国风格数智纹样系统,并延展至茶具、香具、礼品包装与数字应用。
+        </p>
+
+        <div class="work-feature glass reveal">
+          <div class="work-feature__imgwrap"><img class="work-feature__img" src="images/works/board_main.png" alt="潮生灯影 · 主展板" loading="lazy" /></div>
+          <div class="work-feature__info">
+            <span class="work__tag">主展板</span>
+            <h3 class="work-feature__title">潮生灯影 <span class="serif-italic">TIDE &amp; LANTERN</span></h3>
+            <p class="work-feature__slogan">「潮起钱塘,灯映东方」</p>
+            <p class="work-feature__desc">
+              一本完整的数智纹样设计系统:从钱塘潮与硖石灯彩中提取形态,经「提取—解构—重构—生成」,
+              落成标准图形、文创产品与数字纹样延展。
+            </p>
+            <a class="work__link" href="#contact">了解完整设计 →</a>
+          </div>
+        </div>
+
+        <div class="works-grid">
+          <a class="work reveal" href="#" data-title="纹样演化系统" role="button">
+            <div class="work__cover"><img src="images/works/board_main.png" alt="纹样演化" loading="lazy" /></div>
+            <div class="work__info"><span class="work__tag">系统</span><h3>纹样演化系统</h3><p>提取—解构—重构—生成。<br />取潮之动势,灯之光感。</p><span class="work__link">查看 →</span></div>
+          </a>
+          <a class="work work--tall reveal" href="#" data-title="潮纹单元" role="button">
+            <div class="work__cover"><img src="images/works/tide_unit_dark.png" alt="潮纹单元" loading="lazy" /></div>
+            <div class="work__info"><span class="work__tag">标准图形</span><h3>潮纹单元</h3><p>日月 / 夜间双版本,<br />可延展为连续纹样。</p><span class="work__link">查看 →</span></div>
+          </a>
+          <a class="work reveal" href="#" data-title="数字海报" role="button">
+            <div class="work__cover"><img src="images/works/poster_guanchao.png" alt="数字海报" loading="lazy" /></div>
+            <div class="work__info"><span class="work__tag">数字应用</span><h3>数字海报</h3><p>纹样延展为海报、壁纸、<br />AR 滤镜与表情包。</p><span class="work__link">查看 →</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 书单 -->
+    <section class="section" id="books">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__index">02</span>
+          <h2 class="section__title">书单</h2>
+          <span class="section__note">· 已读 8 本</span>
+        </div>
+        <div class="media reveal" data-switcher="book">
+          <div class="media__feature">
+            <img id="bookMain" class="media__main" src="images/books/认知觉醒.jpg" alt="认知觉醒" />
+            <p id="bookMainCap" class="media__cap serif-italic">《认知觉醒》 · ★★★<br />消除模糊,最对症</p>
+            <div class="media__rail" id="bookRail">
+              <img class="rail-thumb is-active" src="images/books/认知觉醒.jpg" data-title="认知觉醒" alt="认知觉醒" />
+              <img class="rail-thumb" src="images/books/围城.jpg" data-title="围城" alt="围城" />
+              <img class="rail-thumb" src="images/books/悉达多.jpg" data-title="悉达多" alt="悉达多" />
+              <img class="rail-thumb" src="images/books/傲慢与偏见.jpg" data-title="傲慢与偏见" alt="傲慢与偏见" />
+              <img class="rail-thumb" src="images/books/我与地坛.jpg" data-title="我与地坛" alt="我与地坛" />
+              <img class="rail-thumb" src="images/books/无人生还.jpg" data-title="无人生还" alt="无人生还" />
+              <img class="rail-thumb" src="images/books/东方快车谋杀案.jpg" data-title="东方快车谋杀案" alt="东方快车谋杀案" />
+              <img class="rail-thumb" src="images/books/罗杰疑案.jpg" data-title="罗杰疑案" alt="罗杰疑案" />
+            </div>
+          </div>
+          <div class="editor-index">
+            <p class="editor-index__intro">把读书当作<b>自我了解</b>与输入的方式,<br />每月精进一本。</p>
+            <ol class="editor-list" id="bookList">
+              <li class="editor-item is-active" data-img="images/books/认知觉醒.jpg" data-title="认知觉醒" data-meta="周岭 · 学习方法 · ★★★"><span class="editor-item__num">01</span><div><h4>认知觉醒</h4><span class="editor-item__meta">周岭 · 学习方法 · ★★★</span></div></li>
+              <li class="editor-item" data-img="images/books/围城.jpg" data-title="围城" data-meta="钱钟书 · 文学 · ★★"><span class="editor-item__num">02</span><div><h4>围城</h4><span class="editor-item__meta">钱钟书 · 文学 · ★★</span></div></li>
+              <li class="editor-item" data-img="images/books/悉达多.jpg" data-title="悉达多" data-meta="赫尔曼·黑塞 · 文学 · ★★"><span class="editor-item__num">03</span><div><h4>悉达多</h4><span class="editor-item__meta">赫尔曼·黑塞 · 文学 · ★★</span></div></li>
+              <li class="editor-item" data-img="images/books/傲慢与偏见.jpg" data-title="傲慢与偏见" data-meta="简·奥斯汀 · 经典 · ★★"><span class="editor-item__num">04</span><div><h4>傲慢与偏见</h4><span class="editor-item__meta">简·奥斯汀 · 经典 · ★★</span></div></li>
+              <li class="editor-item" data-img="images/books/我与地坛.jpg" data-title="我与地坛" data-meta="史铁生 · 散文 · ★★"><span class="editor-item__num">05</span><div><h4>我与地坛</h4><span class="editor-item__meta">史铁生 · 散文 · ★★</span></div></li>
+              <li class="editor-item" data-img="images/books/无人生还.jpg" data-title="无人生还" data-meta="阿加莎 · 悬疑 · ★★"><span class="editor-item__num">06</span><div><h4>无人生还</h4><span class="editor-item__meta">阿加莎 · 悬疑 · ★★</span></div></li>
+              <li class="editor-item" data-img="images/books/东方快车谋杀案.jpg" data-title="东方快车谋杀案" data-meta="阿加莎 · 悬疑 · ★★"><span class="editor-item__num">07</span><div><h4>东方快车谋杀案</h4><span class="editor-item__meta">阿加莎 · 悬疑 · ★★</span></div></li>
+              <li class="editor-item" data-img="images/books/罗杰疑案.jpg" data-title="罗杰疑案" data-meta="阿加莎 · 悬疑 · ★★"><span class="editor-item__num">08</span><div><h4>罗杰疑案</h4><span class="editor-item__meta">阿加莎 · 悬疑 · ★★</span></div></li>
+            </ol>
+          </div>
+        </div>
+        <p class="shelf__note reveal">正在读 / 待读:掌控习惯 · 刻意练习 · 心流 · 原则 · 纳瓦尔宝典 · 人类简史 · 瓦尔登湖 …</p>
+      </div>
+    </section>
+
+    <!-- 影单 -->
+    <section class="section" id="films">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__index">03</span>
+          <h2 class="section__title">影单</h2>
+          <span class="section__note">· 已看 5 部</span>
+        </div>
+        <div class="media media--films reveal" data-switcher="film">
+          <div class="media__feature">
+            <img id="filmMain" class="media__main" src="images/films/肖申克的救赎.webp" alt="肖申克的救赎" />
+            <p id="filmMainCap" class="media__cap serif-italic">《肖申克的救赎》 · 德拉邦特<br />剧情 · 已看</p>
+            <div class="media__rail" id="filmRail">
+              <img class="rail-thumb is-active" src="images/films/肖申克的救赎.webp" data-title="肖申克的救赎" alt="肖申克的救赎" />
+              <img class="rail-thumb" src="images/films/海蒂与爷爷.webp" data-title="海蒂与爷爷" alt="海蒂与爷爷" />
+              <img class="rail-thumb" src="images/films/禁闭岛.webp" data-title="禁闭岛" alt="禁闭岛" />
+              <img class="rail-thumb" src="images/films/无人生还.webp" data-title="无人生还" alt="无人生还" />
+              <img class="rail-thumb" src="images/films/东方快车谋杀案.webp" data-title="东方快车谋杀案" alt="东方快车谋杀案" />
+              <img class="rail-thumb" src="images/films/教父.jpg" data-title="教父" alt="教父" />
+              <img class="rail-thumb" src="images/films/千与千寻.jpg" data-title="千与千寻" alt="千与千寻" />
+              <img class="rail-thumb" src="images/films/花样年华.jpg" data-title="花样年华" alt="花样年华" />
+            </div>
+          </div>
+          <div class="editor-index">
+            <p class="editor-index__intro">好电影是<b>另一种输入</b>,<br />让人看见更大的世界。</p>
+            <ol class="editor-list" id="filmList">
+              <li class="editor-item is-active" data-img="images/films/肖申克的救赎.webp" data-title="肖申克的救赎" data-meta="德拉邦特 · 剧情 · 已看"><span class="editor-item__num">01</span><div><h4>肖申克的救赎</h4><span class="editor-item__meta">德拉邦特 · 剧情 · 已看</span></div></li>
+              <li class="editor-item" data-img="images/films/海蒂与爷爷.webp" data-title="海蒂与爷爷" data-meta="葛斯彭纳 · 剧情 · 已看"><span class="editor-item__num">02</span><div><h4>海蒂与爷爷</h4><span class="editor-item__meta">葛斯彭纳 · 剧情 · 已看</span></div></li>
+              <li class="editor-item" data-img="images/films/禁闭岛.webp" data-title="禁闭岛" data-meta="斯科塞斯 · 悬疑 · 已看"><span class="editor-item__num">03</span><div><h4>禁闭岛</h4><span class="editor-item__meta">斯科塞斯 · 悬疑 · 已看</span></div></li>
+              <li class="editor-item" data-img="images/films/无人生还.webp" data-title="无人生还" data-meta="比贝洛斯 · 悬疑 · 已看"><span class="editor-item__num">04</span><div><h4>无人生还</h4><span class="editor-item__meta">比贝洛斯 · 悬疑 · 已看</span></div></li>
+              <li class="editor-item" data-img="images/films/东方快车谋杀案.webp" data-title="东方快车谋杀案" data-meta="布拉纳 · 悬疑 · 已看"><span class="editor-item__num">05</span><div><h4>东方快车谋杀案</h4><span class="editor-item__meta">布拉纳 · 悬疑 · 已看</span></div></li>
+              <li class="editor-item" data-img="images/films/教父.jpg" data-title="教父" data-meta="科波拉 · 犯罪 · 想看"><span class="editor-item__num">06</span><div><h4>教父</h4><span class="editor-item__meta">科波拉 · 犯罪 · 想看</span></div></li>
+              <li class="editor-item" data-img="images/films/千与千寻.jpg" data-title="千与千寻" data-meta="宫崎骏 · 动画 · 想看"><span class="editor-item__num">07</span><div><h4>千与千寻</h4><span class="editor-item__meta">宫崎骏 · 动画 · 想看</span></div></li>
+              <li class="editor-item" data-img="images/films/花样年华.jpg" data-title="花样年华" data-meta="王家卫 · 爱情 · 想看"><span class="editor-item__num">08</span><div><h4>花样年华</h4><span class="editor-item__meta">王家卫 · 爱情 · 想看</span></div></li>
+            </ol>
+          </div>
+        </div>
+        <p class="shelf__note reveal">想看:七武士 · 2001太空漫游 · 公民凯恩 · 东京物语 · 卡萨布兰卡 · 寄生虫 · 霸王别姬 · 阿甘正传 …</p>
+      </div>
+    </section>
+
+    <!-- 我的系统 -->
+    <section class="section" id="system">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__index">04</span>
+          <h2 class="section__title">我的系统</h2>
+          <span class="section__note">用记录代替感觉,让成长可测量</span>
+        </div>
+        <div class="loop reveal">
+          <div class="loop__bar" aria-hidden="true"></div>
+          <ol class="loop__steps">
+            <li class="loop__step">
+              <span class="loop__step-num">01</span><span class="loop__step-node"></span>
+              <h3>每日记录</h3>
+              <p>只记录最投入的一刻与感触最深的事,不贪多,坚持有正反馈。</p>
+            </li>
+            <li class="loop__step">
+              <span class="loop__step-num">02</span><span class="loop__step-node"></span>
+              <h3>周月复盘</h3>
+              <p>周回顾提模式、月回顾出结论,把自我了解从感觉变成证据链。</p>
+            </li>
+            <li class="loop__step">
+              <span class="loop__step-num">03</span><span class="loop__step-node"></span>
+              <h3>书影输入</h3>
+              <p>读书、观影、记录心流时刻,持续输入,也持续输出创意。</p>
+            </li>
+            <li class="loop__step">
+              <span class="loop__step-num">04</span><span class="loop__step-node"></span>
+              <h3>原则校准</h3>
+              <p>踩过的坑总结成原则,如「测量 &gt; 内省」「课题分离」「先通后优」。</p>
+            </li>
+          </ol>
+          <p class="loop__note serif-italic">记录 → 复盘 → 输入 → 校准,再回到记录。让成长成为一个循环,而不是一条直线。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于 -->
+    <section class="section" id="about">
+      <div class="container about">
+        <figure class="about__portrait reveal">
+          <img class="about__img" src="images/cafe.jpg" alt="咖啡馆里的创作空间" loading="lazy" />
+          <figcaption>Shenyang · China</figcaption>
+        </figure>
+        <div class="about__text reveal">
+          <p class="eyebrow">ABOUT ME</p>
+          <h2 class="section__title">关于我</h2>
+          <p>
+            你好,我是 <strong>Huang</strong>,沈阳建筑大学大二学生。我着迷于把创意和新技术结合——用
+            <span class="accent">生成式 AI</span> 生图、搭自动化工作流、做界面设计,也把读书、电影与自我成长过成长期的事。
+          </p>
+          <p>
+            我相信好作品来自 <span class="accent">重复与热爱</span>:每天记录、每周复盘,让 <span class="accent">AI 成为长期的学习与工作伙伴</span>。
+          </p>
+          <div class="principles">
+            <p class="principles__lead serif-italic">一些踩坑后总结的原则——</p>
+            <div class="principle"><span class="principle__num">№1</span><p class="principle__text"><b>课题分离</b>——「该做什么」由任务决定,「做到什么程度」由我决定。</p></div>
+            <div class="principle"><span class="principle__num">№4</span><p class="principle__text"><b>测量 &gt; 内省</b>——了解自己不靠想,靠记录,两周出数据。</p></div>
+            <div class="principle"><span class="principle__num">№5</span><p class="principle__text"><b>给问题命名</b>——这是校准问题,不是自律问题。</p></div>
+            <div class="principle"><span class="principle__num">№8</span><p class="principle__text"><b>先通后优</b>——先做通,再不断完善,别死磕完美。</p></div>
+          </div>
+          <div class="about__facts">
+            <div class="fact"><span class="fact__k">身份</span><span class="fact__v">大二 · 设计与 AI</span></div>
+            <div class="fact"><span class="fact__k">院校</span><span class="fact__v">沈阳建筑大学</span></div>
+            <div class="fact"><span class="fact__k">方向</span><span class="fact__v">纹样设计 / AI 生图</span></div>
+            <div class="fact"><span class="fact__k">状态</span><span class="fact__v">持续学习,开放合作</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section section--cta" id="contact">
+      <div class="container">
+        <div class="cta reveal">
+          <p class="cta__eyebrow">LET'S CREATE</p>
+          <h2 class="cta__title">把想法,变成<br />看得见的作品。</h2>
+          <p class="cta__sub">无论是一次合作、一个创意,还是一个有趣的讨论——欢迎联系我。</p>
+          <a class="btn btn--primary" href="mailto:hello@huang.dev">hello@huang.dev <span class="btn__arrow">↗</span></a>
+          <div class="cta__socials">
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="WeChat">微信</a>
+            <a href="#" aria-label="Bilibili">Bilibili</a>
+            <a href="#" aria-label="Email">邮箱</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">HUANG<span class="nav__dot">.</span></span>
+      <span class="footer__copy">© 2026 Huang · Made with ♥ &amp; AI</span>
+      <a class="footer__top" href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="关闭">×</button>
+    <img class="lightbox__img" id="lightboxImg" alt="" />
+    <div class="lightbox__cap" id="lightboxCap"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
